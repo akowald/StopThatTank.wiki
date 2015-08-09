@@ -81,4 +81,4 @@ Below is a link to an example on how to set up a Payload map for STT. It makes u
 
 
 
-If you are a map creator and would like additional ways for mappers to interact with STT, feel free to let us know by leaving a comment in the STT Steam Group. 
+If you are a map creator and would like additional ways for mappers to interact with STT, feel free to let us know by leaving a comment in the [steam group](https://steamcommunity.com/groups/StopThatTank). 
