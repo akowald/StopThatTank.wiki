@@ -73,7 +73,7 @@ Also worth mentioning, STT will look for an existing game_round_win for RED team
 
 ## Example Map
 
-Below is a link to an example on how to set up a Payload map for STT. It makes use of all of the above applicable features, and the provided .vmf has comments on relevant entities that can help you understand how things work.
+Below are links to an example on how to set up a Payload map for STT. It makes use of all of the above applicable features, and the provided .vmf has comments on relevant entities that can help you understand how things work.
 
 * [stt_example.bsp](https://github.com/akowald/StopThatTank/raw/master/maps/stt_example.bsp)
 * [stt_example.vmf](https://github.com/akowald/StopThatTank/raw/master/maps/stt_example.vmf)
