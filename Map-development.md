@@ -42,6 +42,11 @@ Entities with specific names can be used to allow for further interaction betwee
 If the entity is spawned automatically by STT, then you don't need to include it in your map. Instead, you simply send any inputs you want to the provided targetname. Hammer will see this as a broken I/O connection, but it will still work correctly.
 
 
+* **stt_is_enabled (logic_relay)**
+     
+
+     * Relays with this name will be triggered on round active (as soon as players can move) if STT is enabled.
+
 * **stt_intermission_started (logic_relay)**
 
 
