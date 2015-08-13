@@ -43,6 +43,7 @@ For **HLstatsX:CE**, new Actions can be added from the Admin panel on the websit
 | giant_damage_race | Player Action | 1      | Damage to Giant in Tank Race |
 | player_revived | Player Action | 2         | Player Revived |
 
+### Common server configurations
 ### 24/7 Stop that Tank!
 This option means that you'd like to run STT all the time and only maps that function with STT. To set up a custom map cycle, create an empty text file called `mapcycle_tank.txt` in your server's `tf/` directory. Populate it with the maps you wish to run. Below is list of all supported maps:
 
@@ -71,7 +72,7 @@ If you do not want STT to run on a particular map, just set the `tank_enabled` c
 
 ## Maintenance
 
-The gamedata that STT uses contains signatures and offsets that are susceptible to breaking on TF2 updates, particularly major ones. If the mod stops working after an update, check back here for a gamedata update. An easy way to get notified about updates is to subscribe to [this](https://steamcommunity.com/groups/StopThatTank/discussions/0/537405286639765278) discussion on the Steam group. Whenever there is any update to the mod you should receive a comment notification on Steam.
+The gamedata that STT uses contains signatures and offsets that are susceptible to breaking on TF2 updates, particularly major ones. If the mod stops working after an update, check back here for a gamedata update. **An easy way to get notified about updates is to subscribe to [this](https://steamcommunity.com/groups/StopThatTank/discussions/0/537405286639765278) discussion on the Steam group.** Whenever there is any update to the mod you should receive a comment notification on Steam.
 
 ### Having problems?
 
