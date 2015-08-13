@@ -27,7 +27,7 @@ You can change any of these cvars by placing them in `tf/cfg/server.cfg` which i
 ### Giant Robot templates and map configs
 You can design your own Giant Robots and tinker with many of the settings on a per-stage basis to suit you. If this interests you, have a quick look these config files (they are well-documented):
 * [giant_robot.cfg - **Payload giant templates**](https://github.com/akowald/StopThatTank/blob/master/addons/sourcemod/configs/stt/giant_robot.cfg)
-* [giant_robot_plr - **Payload race giant templates**](https://github.com/akowald/StopThatTank/blob/master/addons/sourcemod/configs/stt/giant_robot_plr.cfg)
+* [giant_robot_plr.cfg - **Payload race giant templates**](https://github.com/akowald/StopThatTank/blob/master/addons/sourcemod/configs/stt/giant_robot_plr.cfg)
 * [stt.cfg - **Map config file**](https://github.com/akowald/StopThatTank/blob/master/addons/sourcemod/configs/stt/stt.cfg)
 
 ### Stats
