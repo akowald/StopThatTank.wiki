@@ -6,3 +6,5 @@
 | sm_resetbomb |                                      | b      | Resets the bomb in Bomb Deploy mode in case it gets stuck.    |
 | tank_info    |                                      | b      | Prints diagnostic info to console to help with configuring the mod.       |
 | sm_buster    |                                      |        | Prints which teammate is the next Sentry Buster. |
+| sm_pass     |                                       |        | Lets the player toggle whether or not they wish to be a Giant Robot. |
+| stt         |                                       |        | Shows a panel with information about the mod. See _tank_updates_panel_. |
