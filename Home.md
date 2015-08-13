@@ -2,7 +2,8 @@
 You can find resources here to get started with setting up and creating content for Stop that Tank!.
 
 ### Tutorials: ###
-* [How to set up your own server](server-setup)
+* [Setting up a Stop that Tank! server](Setting-up-a-Stop-that-Tank!-server)
 
 ### Useful links: ###
+* [List of console commands and variables (cvars)](List-of-console-commands-and-variables-(cvars))
 * [Map development](map-development)
