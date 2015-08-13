@@ -17,8 +17,21 @@ STT requires a few extensions not included with SourceMod. Here's a handy list o
 Download the latest release of STT [here](https://github.com/akowald/StopThatTank/releases) then extract the files into your server's tf/ directory.
 
 ## Step three: Configuration
-At this point, Stop that Tank! should be installed. If you switch over to a payload or payload race maps, you should see the [tank boss](https://wiki.teamfortress.com/wiki/Tank_Robot). Next, I will briefly go over some common server setups.
+At this point, Stop that Tank! should be installed. If you switch over to a payload or payload race maps, you should see the [tank boss](https://wiki.teamfortress.com/wiki/Tank_Robot).
 
-### 24/7 Stop that Tank! server
-This option means that you'd like to run only the STT gamemode and it's associated maps. To set up a custom map file, create an empty text file called `mapcycle_tank.txt` in the tf/ directory.
 
+### 24/7 Stop that Tank!
+This option means that you'd like to run STT all the time and only maps that function with STT. To set up a custom map cycle, create an empty text file called `mapcycle_tank.txt` in your server's tf/ directory. Populate it with the maps you wish to run. Below is an example:
+
+pl_badwater
+pl_barnblitz
+pl_frontier_final
+pl_goldrush
+pl_hoodoo_final
+pl_upward
+pl_cactuscanyon
+plr_hightower
+plr_pipeline
+plr_nightfall_final
+pl_thundermountain
+pl_borneo
