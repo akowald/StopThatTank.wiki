@@ -9,3 +9,5 @@
 | sm_pass     |                                       |        | Lets the player toggle whether or not they wish to be a Giant Robot. |
 | stt         |                                       |        | Shows a panel with information about the mod. See `tank_updates_panel`. |
 | !giant      |                                        |       | This chat-only command shows info about your team's giant and other templates. |
+
+# Console variables (cvars)
