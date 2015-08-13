@@ -4,3 +4,5 @@
 | sm_makebuster | <#userid\|name> <index\|giant name> | z      | Make the target into a sentry buster with a given template by name or index. |
 | sm_makegiant  | <#userid\|name> <index\|giant name> | z      | Make the target into a giant robot with a given template by name or index.        |
 | sm_resetbomb |                                      | b      | Resets the bomb in Bomb Deploy mode in case it gets stuck.    |
+| tank_info    |                                      | b      | Prints diagnostic info to console to help with configuring the mod.       |
+| sm_buster    |                                      |        | Prints which teammate is the next Sentry Buster. |
