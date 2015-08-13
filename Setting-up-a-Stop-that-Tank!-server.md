@@ -24,6 +24,12 @@ To get the most out of STT, take some time and go over the many commands and cva
 
 You can change any of these cvars by placing them in `tf/cfg/server.cfg` which is executed every map change. Tip: The config file `tf/cfg/stt.cfg` will be executed only when STT is enabled.
 
+### Giant Robot templates and map configs
+You can design your own Giant Robots and tinker with many of the settings on a per-stage basis to suit you. If this interests you, have a quick look these config files (they are well-documented):
+* (https://github.com/akowald/StopThatTank/blob/master/addons/sourcemod/configs/stt/giant_robot.cfg)[giant_robot.cfg - Payload giant templates]
+* (https://github.com/akowald/StopThatTank/blob/master/addons/sourcemod/configs/stt/giant_robot_plr.cfg)[giant_robot_plr - Payload race giant templates]
+* (https://github.com/akowald/StopThatTank/blob/master/addons/sourcemod/configs/stt/stt.cfg)[stt.cfg - Map config file]
+
 ### Stats
 
 Special game log events are built into STT. These events can be tracked by programs such as  [HLstatsX:CE](https://forums.alliedmods.net/forumdisplay.php?f=156) and [gameME](https://www.gameme.com) in order to reward players for completing objectives. To have them tracked, you must first configure your stats system to recognize them.
