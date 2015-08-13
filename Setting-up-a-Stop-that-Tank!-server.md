@@ -17,21 +17,37 @@ STT requires a few extensions not included with SourceMod. Here's a handy list o
 Download the latest release of STT [here](https://github.com/akowald/StopThatTank/releases) then extract the files into your server's tf/ directory.
 
 ## Step three: Configuration
-At this point, Stop that Tank! should be installed. If you switch over to a payload or payload race maps, you should see the [tank boss](https://wiki.teamfortress.com/wiki/Tank_Robot).
+At this point, Stop that Tank! should be installed. If you switch over to a payload or payload race maps, you should see the [tank boss](https://wiki.teamfortress.com/wiki/Tank_Robot). You can type **!stt** in chat to confirm that STT is running.
 
+To get the most out of STT, take some time and go over the many commands and cvars available to you.
+* [List of console commands and variables (cvars)](List-of-commands-and-cvars)
+
+You can change any of these cvars by placing them in `tf/cfg/server.cfg` which is executed every map change. Tip: The config file `tf/cfg/stt.cfg` will be executed only when STT is enabled.
+
+Below explains how to set up several common types of servers.
 
 ### 24/7 Stop that Tank!
-This option means that you'd like to run STT all the time and only maps that function with STT. To set up a custom map cycle, create an empty text file called `mapcycle_tank.txt` in your server's tf/ directory. Populate it with the maps you wish to run. Below is an example:
+This option means that you'd like to run STT all the time and only maps that function with STT. To set up a custom map cycle, create an empty text file called `mapcycle_tank.txt` in your server's `tf/` directory. Populate it with the maps you wish to run. Below is list of all supported maps:
 
-pl_badwater
-pl_barnblitz
-pl_frontier_final
-pl_goldrush
-pl_hoodoo_final
-pl_upward
-pl_cactuscanyon
-plr_hightower
-plr_pipeline
-plr_nightfall_final
-pl_thundermountain
-pl_borneo
+    pl_badwater
+    pl_barnblitz
+    pl_frontier_final
+    pl_goldrush
+    pl_hoodoo_final
+    pl_upward
+    pl_cactuscanyon
+    plr_hightower
+    plr_hightower_event
+    plr_pipeline
+    plr_nightfall_final
+    pl_thundermountain
+    pl_borneo
+
+To tell the server to use your new map cycle, add the following line to your `tf/cfg/server.cfg` file:
+
+    mapcyclefile "mapcycle_tank.txt"
+
+### Niko's amazing multi-mod server!
+This option is for people that would like to run more than one gamemode on their server. STT is designed to quarantine itself when it is disabled so as to not interfere with any other fancy mods you may be running. Out of the box, STT will try and run on any maps with the `pl_`, `plr_`, or `stt_` prefix.
+
+If you do not want STT to run on a particular map, just set the `tank_enabled` convar to `0`. This convar takes effect on map change. Set `tank_enabled` to `1` to turn it back on again.
