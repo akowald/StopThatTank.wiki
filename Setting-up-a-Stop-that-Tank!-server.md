@@ -24,7 +24,24 @@ To get the most out of STT, take some time and go over the many commands and cva
 
 You can change any of these cvars by placing them in `tf/cfg/server.cfg` which is executed every map change. Tip: The config file `tf/cfg/stt.cfg` will be executed only when STT is enabled.
 
-Below explains how to set up several common types of servers.
+### Stats
+
+Special game log events are built into STT. These events can be tracked by programs such as  [HLstatsX:CE](https://forums.alliedmods.net/forumdisplay.php?f=156) and [gameME](https://www.gameme.com) in order to reward players for completing objectives. To have them tracked, you must first configure your stats system to recognize them.
+
+For **HLstatsX:CE**, new Actions can be added from the Admin panel on the website. Under **Game Settings** click on the game your server resides in. Under the expanded options, click on **Actions**. Scroll down and enter the following Actions in the empty new row. When finished, hit the **Apply** button.
+![Reference picture](http://i.imgur.com/noFqfS9.png)
+
+| Action Code | Flags | Player Points Reward | Description |
+| ----------- | ----- | -------------------: | ----------- |
+| bomb_deploy | Player Action | 10           | Bomb Deployment |
+| tank_mvp    | Player Action | 10           | Tank MVP    |
+| giant_mvp   | Player Action | 10           | Giant MVP   |
+| giant_mvp_race | Player Action | 5         | Giant MVP in Tank Race |
+| tank_damage | Player Action | 2            | Damage to Tank |
+| tank_damage_race | Player Action | 1       | Damage to Tank in Tank Race |
+| giant_damage | Player Action | 2           | Damage to Giant Robot |
+| giant_damage_race | Player Action | 1      | Damage to Giant in Tank Race |
+| player_revived | Player Action | 2         | Player Revived |
 
 ### 24/7 Stop that Tank!
 This option means that you'd like to run STT all the time and only maps that function with STT. To set up a custom map cycle, create an empty text file called `mapcycle_tank.txt` in your server's `tf/` directory. Populate it with the maps you wish to run. Below is list of all supported maps:
