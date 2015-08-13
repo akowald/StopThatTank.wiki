@@ -14,10 +14,10 @@ STT requires a few extensions not included with SourceMod. Here's a handy list o
 * (optional) [SendProxy](https://github.com/akowald/sendproxy/releases) - Allows the Giant Engineer to destroy sapped buildings. Removes the miniboss health meter from the Super Spy when he is disguised.
 
 ### Plugin
-Download the latest release of STT [here](https://github.com/akowald/StopThatTank/releases) then extract the files into your server's tf/ directory.
+Download the latest release of STT [here](https://github.com/akowald/StopThatTank/releases) then extract the files into your server's `tf/` directory.
 
 ## Step three: Configuration
-At this point, Stop that Tank! should be installed. If you switch over to a payload or payload race maps, you should see the [tank boss](https://wiki.teamfortress.com/wiki/Tank_Robot). You can type **!stt** in chat to confirm that STT is running.
+At this point, STT should be fully installed. If you switch over to a payload or payload race map, you should see the [tank boss](https://wiki.teamfortress.com/wiki/Tank_Robot). You can type **!stt** in chat to confirm that STT is running.
 
 To get the most out of STT, take some time and go over the many commands and cvars available to you:
 * [List of console commands and variables (cvars)](List-of-commands-and-cvars)
@@ -54,5 +54,8 @@ If you do not want STT to run on a particular map, just set the `tank_enabled` c
 
 ## Maintenance
 
-The gamedata that STT uses contains signatures and offsets that are susceptible to breaking on TF2 updates, particularly major ones. 
+The gamedata that STT uses contains signatures and offsets that are susceptible to breaking on TF2 updates, particularly major ones. If the mod stops working after an update, check back here for a gamedata update. An easy way to get notified about updates is to subscribe to [this](https://steamcommunity.com/groups/StopThatTank/discussions/0/537405286639765278) discussion on the Steam group. Whenever there is any update to the mod you should receive a comment notification on Steam.
 
+### Having problems?
+
+Should you run into a problem while setting up STT, please check all of the logs in SourceMod's `logs` folder for any possible hints. If you are still stumped, feel free to post in the Steam [group](https://steamcommunity.com/groups/StopThatTank) and include any information you were able to gather about the problem and your setup.
