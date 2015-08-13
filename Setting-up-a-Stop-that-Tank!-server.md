@@ -19,7 +19,7 @@ Download the latest release of STT [here](https://github.com/akowald/StopThatTan
 ## Step three: Configuration
 At this point, Stop that Tank! should be installed. If you switch over to a payload or payload race maps, you should see the [tank boss](https://wiki.teamfortress.com/wiki/Tank_Robot). You can type **!stt** in chat to confirm that STT is running.
 
-To get the most out of STT, take some time and go over the many commands and cvars available to you.
+To get the most out of STT, take some time and go over the many commands and cvars available to you:
 * [List of console commands and variables (cvars)](List-of-commands-and-cvars)
 
 You can change any of these cvars by placing them in `tf/cfg/server.cfg` which is executed every map change. Tip: The config file `tf/cfg/stt.cfg` will be executed only when STT is enabled.
@@ -50,4 +50,9 @@ To tell the server to use your new map cycle, add the following line to your `tf
 ### Niko's amazing multi-mod server!
 This option is for people that would like to run more than one gamemode on their server. STT is designed to quarantine itself when it is disabled so as to not interfere with any other fancy mods you may be running. Out of the box, STT will try and run on any maps with the `pl_`, `plr_`, or `stt_` prefix.
 
-If you do not want STT to run on a particular map, just set the `tank_enabled` convar to `0`. This convar takes effect on map change. Set `tank_enabled` to `1` to turn it back on again.
+If you do not want STT to run on a particular map, just set the `tank_enabled` convar to `0`. This convar takes effect on map change. Set `tank_enabled` to `1` to turn STT back on again.
+
+## Maintenance
+
+The gamedata that STT uses contains signatures and offsets that are susceptible to breaking on TF2 updates, particularly major ones. 
+
