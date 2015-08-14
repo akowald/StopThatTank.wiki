@@ -136,6 +136,7 @@
 | tank_stuck_time | 2.0 | Seconds a player must be stuck in a tank to be teleported back out. |
 | tank_superspy_jump_height | 2.0 | Super spy jump height percentage while cloaked. |
 | tank_superspy_move_speed | 1.5 | Super spy move speed percentage while cloaked. |
+| tank_sv_tags | 1 | 0/1 - Whether or not to attempt to set an 'stt' tag inside of sv_tags. |
 | tank_team_blue | ROBOTS | Team name of the BLUE team. |
 | tank_team_blue_plr | BLU-BOTS | Team name of the BLUE team in plr. |
 | tank_team_red | HUMANS | Team name of the RED team. |
@@ -143,5 +144,6 @@
 | tank_teleport_uber | 1.0 | Seconds of uber when a player uses a giant engineer's teleporter. |
 | tank_time_tip | 220 | Seconds in between chat tips. Anything less than 0 disables chat tips. |
 | tank_updates_panel | 1 | 0 - never show updates panel \| 1 - only show when requested by !stt in chat \| 2 - show when the player first spawns. |
+| tank_version |  | Current version # |
 | tank_weapon_inspect | 2 | 0 - no changes to the game \| 1 - only the giant's weapons can be inspected \| 2 - every weapon can be inspected. |
 | tank_zap_penalty | 200 | Metal penalty for zapping Sir Nukesalot's projectile with the short circuit. |
