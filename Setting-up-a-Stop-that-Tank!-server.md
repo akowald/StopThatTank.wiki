@@ -55,17 +55,17 @@ This option means that you'd like to run STT all the time and only maps that fun
 
     pl_badwater
     pl_barnblitz
+    pl_cactuscanyon
     pl_frontier_final
     pl_goldrush
     pl_hoodoo_final
     pl_upward
-    pl_cactuscanyon
+    pl_borneo
     plr_hightower
     plr_hightower_event
-    plr_pipeline
     plr_nightfall_final
+    plr_pipeline
     pl_thundermountain
-    pl_borneo
 
 To tell the server to use your new map cycle, add the following line to your `tf/cfg/server.cfg` file:
 
