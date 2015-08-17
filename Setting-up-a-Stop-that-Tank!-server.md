@@ -78,7 +78,13 @@ If you do not want STT to run on a particular map, just set the `tank_enabled` c
 
 ## Maintenance
 
-The gamedata that STT uses contains signatures and offsets that are susceptible to breaking on TF2 updates, particularly major ones. If the mod stops working after an update, check back here for a gamedata update. **An easy way to get notified about updates is to subscribe to [this](https://steamcommunity.com/groups/StopThatTank/discussions/0/537405286639765278) discussion on the Steam group.** Whenever there is any update to the mod you should receive a comment notification on Steam.
+The gamedata that STT uses contains signatures and offsets that are susceptible to breaking on TF2 updates, particularly major ones. If the mod stops working after an update, check back here for a gamedata update.
+
+### Staying in touch
+Here are some ways to get notified about updates:
+* Subscribe to [this](https://steamcommunity.com/groups/StopThatTank/discussions/0/537405286639765278) discussion on the Steam group. Whenever there is any update to the mod you should receive a comment notification on Steam.
+* Subscribe to [this](https://forums.alliedmods.net/showthread.php?p=2333844) thread on AlliedModders.
+* [This](https://github.com/akowald/StopThatTank/releases.atom) Atom feed for releases on GitHub.
 
 ### Having problems?
 
