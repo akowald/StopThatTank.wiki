@@ -6,5 +6,5 @@ You can find resources here to get started with setting up and creating content 
 
 ### Useful links: ###
 * [List of console commands and variables (cvars)](List-of-console-commands-and-variables-(cvars))
-* [How to make a Stop that Tank! map](How-to-make-a-Stop-that-Tank!-map)
+* [Map development](Map-development)
 * [FAQ](FAQ)
