@@ -7,3 +7,9 @@ Yes, STT has support for TFBots. On offensive they will escort the cart and deli
 ## That sucks, is there anyway I can run TFBots with STT?
 
 Yes, to prevent any changes to the nav mesh system, set the convar `tank_nav_mesh` to `0`.
+
+## How can I add STT support for pre-existing custom maps?
+
+For the most part, STT will work automatically on any Payload or Payload Race map. 
+
+However, the Tank may get stuck in tight areas, or fall through "dynamic" objects such as moving bridges or elevators. Also, non-stock Payload cart models may not be made invisible automatically. Both issues can be fixed server-side. More information and examples of this can be found in the **stt.cfg**.
