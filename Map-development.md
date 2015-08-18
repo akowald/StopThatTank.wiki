@@ -1,3 +1,6 @@
+**This page serves as a guide for map creators.** If you are a server operator looking to add a pre-existing custom map to your STT server, check out the [FAQ page](https://github.com/akowald/StopThatTank/wiki/FAQ) instead.
+
+
 ## The Basics & Testing Your Map
 
 STT mostly works on its own on any Payload or Payload Race map. So if you make a map that works on either of these gamemodes, it can be played on STT too.
