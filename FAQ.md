@@ -12,4 +12,6 @@ Yes, to prevent any changes to the nav mesh system, set the convar `tank_nav_mes
 
 For the most part, STT will work automatically on any Payload or Payload Race map. 
 
-However, the Tank may get stuck in tight areas, or fall through "dynamic" objects such as moving bridges or elevators. Also, non-stock Payload cart models may not be made invisible automatically. Both issues can be fixed server-side. More information and examples of this can be found in the **stt.cfg**.
+However, the Tank may get stuck in tight areas, or fall through "dynamic" objects such as moving bridges or elevators. Also, non-stock Payload cart models may not be made invisible automatically. Both issues can be fixed server-side. 
+
+More information and examples of fixes can be found in the **stt.cfg** file.
