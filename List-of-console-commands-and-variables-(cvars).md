@@ -141,6 +141,9 @@
 | tank_team_blue_plr | BLU-BOTS | Team name of the BLUE team in plr. |
 | tank_team_red | HUMANS | Team name of the RED team. |
 | tank_team_red_plr | RED-BOTS | Team name of the RED team in plr. |
+| tank_teleport_goal |  | The targetname of the path_track to teleport the cart to when the bomb is deployed. The cart will start moving forward from this position and trigger a win. |
+| tank_teleport_start_blue |  | The targetname of the path_track to teleport the cart to when the round begins. Leaving this blank will use start_node from the team_train_watcher. Set this to "disabled" to disable teleporting. |
+| tank_teleport_start_red |  | The targetname of the path_track to teleport the cart to when the round begins. Leaving this blank will use start_node from the team_train_watcher. Set this to "disabled" to disable teleporting. |
 | tank_teleport_uber | 1.0 | Seconds of uber when a player uses a giant engineer's teleporter. |
 | tank_time_tip | 220 | Seconds in between chat tips. Anything less than 0 disables chat tips. |
 | tank_updates_panel | 1 | 0 - never show updates panel \| 1 - only show when requested by !stt in chat \| 2 - show when the player first spawns. |
