@@ -1,16 +1,4 @@
 # Commands
-| Name          | Arguments                         | [Access](https://wiki.alliedmods.net/Adding_Admins_(SourceMod)#Levels)  | Description |
-| ------------- |---------------------------------- | :------: | ----------- |
-| sm_makebuster | <#userid\|name> <index\|giant name> | z      | Make the target into a sentry buster with a given template by name or index. |
-| sm_makegiant  | <#userid\|name> <index\|giant name> | z      | Make the target into a giant robot with a given template by name or index.        |
-| sm_resetbomb |                                      | b      | Resets the bomb in Bomb Deploy mode in case it gets stuck.    |
-| tank_info    |                                      | b      | Prints diagnostic info to console to help with configuring the mod.       |
-| sm_buster    |                                      |        | Prints which teammate is the next Sentry Buster. |
-| sm_pass     |                                       |        | Lets the player toggle whether or not they wish to be a Giant Robot or Sentry Buster. |
-| stt         |                                       |        | Shows a panel with information about the mod. See `tank_updates_panel`. |
-| !giant      |                                        |       | This chat-only command shows info about your team's giant and other templates. |
-
-# Console variables (cvars)
 | Name | Default value | Description |
 | :--- | ------------: | :---------- |
 | tank_bomb_buffs_cutoff | 10 | Minimum player count required bomb carrier buffs to be activated. |
@@ -42,7 +30,7 @@
 | tank_buster_trigger_giant_plr | 1500 | A sentry buster can spawn when this damage is dealt to the giant by a sentry in plr_ maps. |
 | tank_buster_trigger_robot | 6 | A sentry buster can spawn after the specified robot kills. |
 | tank_buster_trigger_robot_plr | 5 | A sentry buster can spawn after the specified robot kills in plr_ maps. |
-| tank_buster_trigger_tank | 2700 | A sentry buster can spawn when this damage is dealt to the tank by a sentry. |
+| tank_buster_trigger_tank | 2500 | A sentry buster can spawn when this damage is dealt to the tank by a sentry. |
 | tank_buster_trigger_tank_plr | 3250 | A sentry buster can spawn when this damage is dealt to the tank by a sentry in plr_ maps. |
 | tank_checkpoint_cutoff | 0.80 | Percentage of tank max health where checkpoint healing stops. |
 | tank_checkpoint_distance | 5600 | Track distance for each simulated extra tank. These are used in checkpoint tank health bonus calculation. |
@@ -81,6 +69,7 @@
 | tank_giant_cutoff_time | 17.0 | Seconds after a bomb deploy round begins that a giant can no longer replace an afk/disconnected giant. (May need to add 5.0s, round start is when the countdown begins) |
 | tank_giant_force | -1 | Index of giant template to pick. (-1 = random) |
 | tank_giant_health_multiplier | 1.0 | Set a giant max health multiplier that is applied to the total health of the tank. (includes overheal) 2.0 = double giant health. |
+| tank_giant_hhh_cap | 250.0 | Damage cap for the HHH Halloween boss against the giant. |
 | tank_giant_knife_damage | 500 | Increase backstab damage against Giant Robots by given damage. |
 | tank_giant_time_afk | 7.0 | Seconds after spawning when a giant will be considered AFK. |
 | tank_giant_warn_time | 5.0 | Minimum time (in seconds) that a giant must be warned before that giant is spawned into the game. |
