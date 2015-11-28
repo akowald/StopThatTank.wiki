@@ -78,7 +78,7 @@ This option is for people that would like to run more than one gamemode on their
 If you do not want STT to run on a particular map, just set the `tank_enabled` convar to `0`. This convar takes effect on map change. Set `tank_enabled` to `1` to turn STT back on again.
 
 ### sv_pure
-A pure server forces clients to use content that matches the server. The default value of sv_pure 0 applies the rules in `cfg/pure_server_minimal.txt` only. These rules miss a few MVM particles which players can use to their advantage to block particles from the tank, sentry buster, or bomb explosion. To prevent players from being able to do this, add the following lines to `cfg/pure_server_minimal.txt`:
+A pure server forces clients to use content that matches the server. The default value of `sv_pure 0` applies the rules in `cfg/pure_server_minimal.txt` only. These rules miss a few MVM particles which players can use to their advantage to block particles from the tank, sentry buster, or bomb explosion. To prevent players from being able to do this, add the following lines to `cfg/pure_server_minimal.txt`:
 
     particles/bigboom.pcf                     trusted_source
     particles/bigboom_dx80.pcf                trusted_source
