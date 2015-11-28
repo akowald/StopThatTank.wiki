@@ -1,4 +1,4 @@
- # Commands
+# Commands
 | Name          | Arguments                         | [Access](https://wiki.alliedmods.net/Adding_Admins_(SourceMod)#Levels)  | Description |
 | ------------- |---------------------------------- | :------: | ----------- |
 | sm_makebuster | <#userid\|name> <index\|giant name> | z      | Make the target into a sentry buster with a given template by name or index. |
