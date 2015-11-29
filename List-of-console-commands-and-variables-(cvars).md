@@ -22,7 +22,6 @@
 | tank_bomb_heal_duration | 3.0 | Time (seconds) duration of heal effect when a normal robot picks up the bomb. |
 | tank_bomb_minicrits_duration | -1.0 | Time (seconds) duration of minicrits when a normal robot picks up the bomb. |
 | tank_bomb_move_speed | 0.8 | Move speed bonus for normal bomb carriers. (percentage) |
-| tank_bomb_points_giant | 1000 | Giant damage required to be rewarded with scoreboard points. |
 | tank_bomb_return_time | 50 | Time (in seconds) that it takes for a dropped bomb to expire. |
 | tank_bomb_round_time | 2.5 | Timelimit (in minutes) that the robots are under to deliever the bomb. |
 | tank_bomb_time_add | 60 | Time (seconds) added when a robot captures a control point with the bomb. |
@@ -80,9 +79,11 @@
 | tank_giant_cooldown | 30.0 | Time (minutes) that must pass in order for a player to be chosen as a giant again. |
 | tank_giant_cutoff_time | 17.0 | Seconds after a bomb deploy round begins that a giant can no longer replace an afk/disconnected giant. (May need to add 5.0s, round start is when the countdown begins) |
 | tank_giant_force | -1 | Index of giant template to pick. (-1 = random) |
+| tank_giant_gibs | 5 | Number of gibs that spawn when a giant is destroyed. Set to 0 to spawn no gibs. |
 | tank_giant_health_multiplier | 1.0 | Set a giant max health multiplier that is applied to the total health of the tank. (includes overheal) 2.0 = double giant health. |
 | tank_giant_hhh_cap | 250.0 | Damage cap for the HHH Halloween boss against the giant. |
 | tank_giant_knife_damage | 500 | Increase backstab damage against Giant Robots by given damage. |
+| tank_giant_scale_healing | 1 | 0/1 - Enable or disable giant healing scaling for low player counts in pl. |
 | tank_giant_time_afk | 7.0 | Seconds after spawning when a giant will be considered AFK. |
 | tank_giant_warn_time | 5.0 | Minimum time (in seconds) that a giant must be warned before that giant is spawned into the game. |
 | tank_goal_distance | 325.0 | When the tank reaches this distance to the goal, it will be parented to the cart. |
@@ -92,14 +93,16 @@
 | tank_health_distance | 1.0 | Multiplier for the health based on how long the track is for the current stage. |
 | tank_health_multiplier | 1.0 | Set a tank max health multiplier that is applied to the final max health of the tank. 2.0 = double tank health. |
 | tank_health_player | 520 | Additional tank health per player on the red team. |
-| tank_helltower_time_gates_open | 40.0 | Seconds after hell starts that the gates open in hell. This triggers the relay which will then delay an additional 29 seconds. |
+| tank_helltower_time_gates_open | 30.0 | Seconds after hell starts that the gates open in hell. This triggers the relay which will then delay an additional 29 seconds. |
 | tank_is_finale | yes | By default the tank will deploy the bomb and explode when it reaches the end of the tracks. For multi-stage maps, set this to "no" to prevent that from happening. |
 | tank_lava_pushup | 600.0 | How much the giant should be boosted if he falls into the lava in helltower. |
 | tank_metal_mult | 1.65 | Metal multiplier for RED engineers or ALL on plr_. |
 | tank_min_plant_distance | 100.0 | The minimum distance the bomb planter must be from the goal path_track node in order to deploy the bomb. |
 | tank_nav_mesh | 1 | 0/1 - Enable or disable the memory patch that disables TF2's nav mesh system. This fixes multiple server crashes at the cost of preventing the bots from working correctly. |
 | tank_official_server | 0 | This turns on specific messages only for our server. |
+| tank_points_damage_giant | 1000 | Giant damage required to be rewarded with scoreboard points. |
 | tank_points_damage_tank | 1000 | Tank damage required to be rewarded with scoreboard points. |
+| tank_points_for_deploy | 5 | Scoreboard points awarded when a bomb carrier deploys the bomb in pl. |
 | tank_points_for_giant | 2 | Scoreboard points awarded when enough damage is done to the giant. |
 | tank_points_for_giant_plr | 1 | Scoreboard points awarded when enough damage is done to the giant. |
 | tank_points_for_tank | 2 | Scoreboard points awarded when enough damage is done to the tank. |
@@ -125,8 +128,9 @@
 | tank_reanimator_revive_multiplier | 10 | The health added for each successful revive of a player. |
 | tank_respawn_base | 0.1 | Respawn time base for both teams. |
 | tank_respawn_bomb | 3.0 | Respawn time for RED during the bomb mission. This will be scaled to playercount: x/24*this = final respawn time. |
-| tank_respawn_giant | 7.0 | Respawn time for BLU when a giant is out. Note: This will be scaled to playercount: x/24*this = final respawn time. |
+| tank_respawn_giant | 9.0 | Respawn time for BLU when a giant is out. Note: This will be scaled to playercount: x/24*this = final respawn time. |
 | tank_respawn_race | 3.0 | Respawn time for both teams in tank race (plr). Note: This will be scaled to playercount: x/24*this = final respawn time. |
+| tank_respawn_scale_min | 0.5 | Scaled respawn times will be a minimum of this percentage. Set to a high number such as 5.0 to disable. |
 | tank_robot | 1 | 0/1 - Make use of robot player models. |
 | tank_scramble_enabled | 1 | 0/1 - Enable or disable triggering team scrambles. |
 | tank_scramble_giants | 2 | Scramble teams in payload race if one team has this many or more giants alive when the round is over. Set to -1 to disable. |
