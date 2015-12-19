@@ -63,6 +63,7 @@ This option means that you'd like to run STT all the time and only maps that fun
     pl_upward
     pl_borneo
     pl_millstone_event
+    pl_snowycoast
     plr_hightower
     plr_hightower_event
     plr_nightfall_final
