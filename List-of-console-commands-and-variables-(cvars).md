@@ -27,6 +27,7 @@
 | tank_bomb_time_add | 60 | Time (seconds) added when a robot captures a control point with the bomb. |
 | tank_bomb_time_deploy | 1.9 | Seconds that it takes for a robot to deploy a bomb. |
 | tank_bomb_time_penalty | 8.0 | Time (seconds) after a bomb turns up out of bounds that it is respawned back in the game. |
+| tank_bomb_win_speed | 500.0 | Speed of the payload cart when the robots deploy the bomb, winning the round. |
 | tank_buster_cap | 1000 | Damage cap against giant robots. |
 | tank_buster_excempt_medic_uber | 0.5 | Uber built to excempt the player from becoming a sentry buster. 0.5 = 50%. |
 | tank_buster_explode_damage | 2500 | Damage dealt inside explosion radius. |
@@ -37,7 +38,7 @@
 | tank_buster_formula_sentry_mult | 5.0 | Sentry multiplier part for: base - (sentry_mult * active_sentries) |
 | tank_buster_time_pause | 10.0 | Minimum time (in seconds) enforced on the buster timer when it becomes unpaused. |
 | tank_buster_time_warn | 3.0 | Time (seconds) duration where a player will be warned that he will become a sentry buster and have a chance to pass. |
-| tank_buster_trigger_giant | 2000 | A sentry buster can spawn when this damage is dealt to the giant by a sentry. |
+| tank_buster_trigger_giant | 1800 | A sentry buster can spawn when this damage is dealt to the giant by a sentry. |
 | tank_buster_trigger_giant_plr | 1500 | A sentry buster can spawn when this damage is dealt to the giant by a sentry in plr_ maps. |
 | tank_buster_trigger_robot | 6 | A sentry buster can spawn after the specified robot kills. |
 | tank_buster_trigger_robot_plr | 5 | A sentry buster can spawn after the specified robot kills in plr_ maps. |
@@ -95,6 +96,7 @@
 | tank_health_player | 520 | Additional tank health per player on the red team. |
 | tank_helltower_time_gates_open | 30.0 | Seconds after hell starts that the gates open in hell. This triggers the relay which will then delay an additional 29 seconds. |
 | tank_is_finale | yes | By default the tank will deploy the bomb and explode when it reaches the end of the tracks. For multi-stage maps, set this to "no" to prevent that from happening. |
+| tank_jarate_on_hit_time | 3.0 | Seconds that jarate is applied for the jarate_on_hit giant tag. |
 | tank_lava_pushup | 600.0 | How much the giant should be boosted if he falls into the lava in helltower. |
 | tank_metal_mult | 1.65 | Metal multiplier for RED engineers or ALL on plr_. |
 | tank_min_plant_distance | 100.0 | The minimum distance the bomb planter must be from the goal path_track node in order to deploy the bomb. |
@@ -107,11 +109,11 @@
 | tank_points_for_giant_plr | 1 | Scoreboard points awarded when enough damage is done to the giant. |
 | tank_points_for_tank | 2 | Scoreboard points awarded when enough damage is done to the tank. |
 | tank_points_for_tank_plr | 1 | Scoreboard points awarded when enough damage is done to the tank. |
-| tank_race_damage_average | 15 | base + EPC * average \| The average damage in the formula for each level interval. |
+| tank_race_damage_average | 9 | base + EPC * average \| The average damage in the formula for each level interval. |
 | tank_race_damage_base | 50 | base + EPC * average \| The base damage in the formula for each level interval. |
 | tank_race_giant_health_min | 0.5 | Minimum percentage that giant health and overheal will be scaled to based on opposite team player count in plr_. |
 | tank_race_interval | 3.0 | Time (seconds) in between tank level/speed changes. |
-| tank_race_level_0 | -0.5 | -1.0-0.0 - The speed the tank moves backwards < on hills as a percentage of maxspeed. |
+| tank_race_level_0 | -0.24 | -1.0-0.0 - The speed the tank moves backwards < on hills as a percentage of maxspeed. |
 | tank_race_level_1 | 0.15 | 0.0-1.0 - The speed the tank moves at x1 as a percentage of maxspeed. |
 | tank_race_level_2 | 0.4 | 0.0-1.0 - The speed the tank moves at x2 as a percentage of maxspeed. |
 | tank_race_level_3 | 0.7 | 0.0-1.0 - The speed the tank moves at x3 as a percentage of maxspeed. |
@@ -120,7 +122,7 @@
 | tank_race_time_giant_start | 1.0 | Time (minutes) after tanks start moving when giant robots will spawn. |
 | tank_race_time_intermission | 0.9 | Time (minutes) after giants spawn that the tanks will move again. Set to -1.0 to disable intermission. Can't be less than 0.2. |
 | tank_race_time_overtime | 4.0 | Time (minutes) after the final wave that overtime will begin and the cart will no longer move backwards. |
-| tank_race_time_wave | 1.333 | Time (minutes) between giant waves in payload race. The first giant spawn time is set with tank_race_time_giant_start. |
+| tank_race_time_wave | 1.0 | Time (minutes) between giant waves in payload race. The first giant spawn time is set with tank_race_time_giant_start. |
 | tank_rage_base | 45.0 | Time (seconds) that the giant has to do damage before they expire. |
 | tank_rage_low | 20.0 | The rage meter will show when the player's rage meter has this much time (seconds) left. |
 | tank_rage_scale | 25.0 | The maximum time (seconds) that will be added to the rage meter base. This will scale for player count. |
