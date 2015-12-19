@@ -51,7 +51,7 @@ For **HLstatsX:CE**, new Actions can be added from the Admin panel on the websit
 
 ### Common server configurations
 ### 24/7 Stop that Tank!
-This option means that you'd like to run STT all the time and only maps that function with STT. To set up a custom map cycle, create an empty text file called `mapcycle_tank.txt` in your server's `tf/` directory. Populate it with the maps you wish to run. Below is list of all supported maps:
+This option means that you'd like to run STT all the time and only maps that function with STT. To set up a custom map cycle, create an empty text file called `mapcycle_tank.txt` in your server's `tf/` directory. Populate it with the maps you wish to run. Below is list of all the official supported maps:
 
     pl_badwater
     pl_barnblitz
