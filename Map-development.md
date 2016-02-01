@@ -75,7 +75,7 @@ If the entity is spawned automatically by STT, then you don't need to include it
 * **stt_godmode_tank (logic_relay)**
 
 
-     * This relay lets the map control when the Tank takes damage. To enable godmode on the BLU tank, fire the **FireUser3** input. To remove godmode on the BLU tank, fire the **FireUser4** input. To enable godmode on the RED tank, fire the **FireUser1** input. To remove godmode on the RED tank, fire the **FireUser2**.
+     * This relay lets the map control when the Tank takes damage. To enable godmode on the BLU tank, fire the **FireUser3** input. To remove godmode on the BLU tank, fire the **FireUser4** input. To enable godmode on the RED tank, fire the **FireUser1** input. To remove godmode on the RED tank, fire the **FireUser2** input.
 
 
 
