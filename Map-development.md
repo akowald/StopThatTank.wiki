@@ -38,6 +38,10 @@ If you discover a spot where the Tank gets stuck at in your map, here's how to f
 4. For Payload Race, the above still applies. In order to parent the RED Tank, you can use the **FireUser1** input to the stt_parent_tank relay. To unparent the RED Tank, you can use the **FireUser2** input.
 
 
+## Adding or removing Tank health
+
+Use the **AddHealth** input on the tank_boss to increase the Tank's health up to its max health. Use the **RemoveHealth** input on the tank_boss to decrease the Tank's health. Set a high enough number (e.g. 2000000) to trigger the destruction of the Tank. As an entity filter, you may use the _tank_boss_ classname or the targetnames _stt_tank_red_ or _stt_tank_blu_.
+
 ## Other STT Specific Information
 
 Entities with specific names can be used to allow for further interaction between the mapper and STT. The required entity classname is mentioned in parentheses if the entity in question is supposed to be created by the map.
