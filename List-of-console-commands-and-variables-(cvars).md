@@ -9,6 +9,7 @@
 | sm_pass     |                                       |        | Lets the player toggle whether or not they wish to be a Giant Robot or Sentry Buster. |
 | stt         |                                       |        | Shows a panel with information about the mod. See `tank_updates_panel`. |
 | !giant      |                                        |       | This chat-only command shows info about your team's giant and other templates. |
+| tank_explode |                                       | z     | Causes the BLU Tank to explode. |
 
 # Console variables (cvars)
 | Name | Default value | Description |
