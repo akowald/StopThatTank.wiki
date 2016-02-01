@@ -15,9 +15,8 @@
 | Name | Default value | Description |
 | :--- | ------------: | :---------- |
 | tank_bomb_buffs_cutoff | 10 | Minimum player count required bomb carrier buffs to be activated. |
-| tank_bomb_capture_distance | 175.0 | Capture area length & width for the bomb carrier. |
-| tank_bomb_capture_distance_height | 125.0 | Capture area height for the bomb carrier. |
 | tank_bomb_capture_rate | 2.9 | Capture rate for robots to capture a control point with the bomb. |
+| tank_bomb_capture_size | -175.0 -175.0 -50.0 175.0 175.0 125.0 | Define the bomb capture area size. First 3 numbers are the x,y,z mins. Last 3 numbers are the x,y,z maxs. Delimited by space. |
 | tank_bomb_distance_warn | 650.0 | Distance the bomb must be from the goal for warnings to sound. |
 | tank_bomb_heal_cooldown | 10.0 | Time (seconds) between dropping the bomb and picking it up that heal effects are granted. |
 | tank_bomb_heal_duration | 3.0 | Time (seconds) duration of heal effect when a normal robot picks up the bomb. |
@@ -25,6 +24,7 @@
 | tank_bomb_move_speed | 0.8 | Move speed bonus for normal bomb carriers. (percentage) |
 | tank_bomb_return_time | 50 | Time (in seconds) that it takes for a dropped bomb to expire. |
 | tank_bomb_round_time | 2.5 | Timelimit (in minutes) that the robots are under to deliever the bomb. |
+| tank_bomb_skip_distance | 500.0 | Distance you must be to a locked control point to trigger the skipped annotation. |
 | tank_bomb_time_add | 60 | Time (seconds) added when a robot captures a control point with the bomb. |
 | tank_bomb_time_deploy | 1.9 | Seconds that it takes for a robot to deploy a bomb. |
 | tank_bomb_time_penalty | 8.0 | Time (seconds) after a bomb turns up out of bounds that it is respawned back in the game. |
@@ -80,6 +80,10 @@
 | tank_giant_ammo_multiplier | 10.0 | Ammo multiplier for giant robots. |
 | tank_giant_cooldown | 30.0 | Time (minutes) that must pass in order for a player to be chosen as a giant again. |
 | tank_giant_cutoff_time | 17.0 | Seconds after a bomb deploy round begins that a giant can no longer replace an afk/disconnected giant. (May need to add 5.0s, round start is when the countdown begins) |
+| tank_giant_deathpit_boost | 1 | 0/1 - Enable or disable boosting Giant Robots out of deathpits. |
+| tank_giant_deathpit_cooldown | 0.4 | The time (seconds) that must pass before the giant can be hurt/teleported again. |
+| tank_giant_deathpit_damage | 500.0 | The amount of damage the giant should take when they fall into a death pit. |
+| tank_giant_deathpit_min_z | 500.0 | Minimum boost scaling in the Z(up) direction. |
 | tank_giant_force | -1 | Index of giant template to pick. (-1 = random) |
 | tank_giant_gibs | 5 | Number of gibs that spawn when a giant is destroyed. Set to 0 to spawn no gibs. |
 | tank_giant_health_multiplier | 1.0 | Set a giant max health multiplier that is applied to the total health of the tank. (includes overheal) 2.0 = double giant health. |
@@ -98,10 +102,8 @@
 | tank_helltower_time_gates_open | 30.0 | Seconds after hell starts that the gates open in hell. This triggers the relay which will then delay an additional 29 seconds. |
 | tank_is_finale | yes | By default the tank will deploy the bomb and explode when it reaches the end of the tracks. For multi-stage maps, set this to "no" to prevent that from happening. |
 | tank_jarate_on_hit_time | 3.0 | Seconds that jarate is applied for the jarate_on_hit giant tag. |
-| tank_lava_pushup | 600.0 | How much the giant should be boosted if he falls into the lava in helltower. |
 | tank_metal_mult | 1.65 | Metal multiplier for RED engineers or ALL on plr_. |
 | tank_min_plant_distance | 100.0 | The minimum distance the bomb planter must be from the goal path_track node in order to deploy the bomb. |
-| tank_nav_mesh | 1 | 0/1 - Enable or disable the memory patch that disables TF2's nav mesh system. This fixes multiple server crashes at the cost of preventing the bots from working correctly. |
 | tank_official_server | 0 | This turns on specific messages only for our server. |
 | tank_points_damage_giant | 1000 | Giant damage required to be rewarded with scoreboard points. |
 | tank_points_damage_tank | 1000 | Tank damage required to be rewarded with scoreboard points. |
@@ -123,14 +125,18 @@
 | tank_race_time_giant_start | 1.0 | Time (minutes) after tanks start moving when giant robots will spawn. |
 | tank_race_time_intermission | 0.9 | Time (minutes) after giants spawn that the tanks will move again. Set to -1.0 to disable intermission. Can't be less than 0.2. |
 | tank_race_time_overtime | 4.0 | Time (minutes) after the final wave that overtime will begin and the cart will no longer move backwards. |
-| tank_race_time_wave | 1.0 | Time (minutes) between giant waves in payload race. The first giant spawn time is set with tank_race_time_giant_start. |
+| tank_race_time_wave | 0.75 | Time (minutes) between giant waves in payload race. The first giant spawn time is set with tank_race_time_giant_start. |
 | tank_rage_base | 45.0 | Time (seconds) that the giant has to do damage before they expire. |
 | tank_rage_low | 20.0 | The rage meter will show when the player's rage meter has this much time (seconds) left. |
 | tank_rage_scale | 25.0 | The maximum time (seconds) that will be added to the rage meter base. This will scale for player count. |
 | tank_reanimator_maxhealth_multiplier | 0.5 | The max health multiplier of the player's max health. |
 | tank_reanimator_revive_multiplier | 10 | The health added for each successful revive of a player. |
+| tank_respawn_advantage_cap | 3 | Maximum Giant Robot advantage amount that can be factored into respawn time. Set to 0 to disable. |
+| tank_respawn_advantage_mult | 3.0 | Respawn time multiplier per each Giant Robot advantage. |
+| tank_respawn_advantage_runaway | 2 | When the Giant Robot advantage is equal to or greater than this, the opposite team's respawn is reduced. Set to a really high number like 100 to disable. |
 | tank_respawn_base | 0.1 | Respawn time base for both teams. |
 | tank_respawn_bomb | 3.0 | Respawn time for RED during the bomb mission. This will be scaled to playercount: x/24*this = final respawn time. |
+| tank_respawn_cart_behind | 0.25 | A team's tank is considered behind if the difference is greater than this percentage of total track length. Set to over 1.0 to disable. |
 | tank_respawn_giant | 9.0 | Respawn time for BLU when a giant is out. Note: This will be scaled to playercount: x/24*this = final respawn time. |
 | tank_respawn_race | 3.0 | Respawn time for both teams in tank race (plr). Note: This will be scaled to playercount: x/24*this = final respawn time. |
 | tank_respawn_scale_min | 0.5 | Scaled respawn times will be a minimum of this percentage. Set to a high number such as 5.0 to disable. |
