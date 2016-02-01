@@ -33,7 +33,7 @@ If you discover a spot where the Tank gets stuck at in your map, here's how to f
 
 2. When the Tank gets near the trouble spot, send the **FireUser3** input to the above relay in order to apply the fix. This will parent the BLU Tank to the invisible Payload cart, which then allows it to proceed without getting stuck in a tight area. It also will no longer fall through dynamic surfaces for as long as it's parented, such as moving bridges or elevators. 
 
-3. When the Tank has gotten passed the trouble spot, send the **FireUser4** input to the stt_parent_tank relay in order to disable the fix. It's important to do this, since parenting the Tank comes with some undesirable side effects, such as causing players to "stick" to the Tank.
+3. When the Tank has gotten passed the trouble spot, send the **FireUser4** input to the stt_parent_tank relay in order to unparent the BLU tank. It's important to do this, since parenting the Tank comes with some undesirable side effects, such as causing players to "stick" to the Tank.
 
 4. For Payload Race, the above still applies. In order to parent the RED Tank, you can use the **FireUser1** input to the stt_parent_tank relay. To unparent the RED Tank, you can use the **FireUser2** input.
 
