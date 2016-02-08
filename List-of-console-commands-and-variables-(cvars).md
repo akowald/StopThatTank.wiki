@@ -14,7 +14,7 @@
 # Console variables (cvars)
 | Name | Default value | Description |
 | :--- | ------------: | :---------- |
-| tank_bomb_buffs_cutoff | 10 | Minimum player count required bomb carrier buffs to be activated. |
+| tank_bomb_buffs_cutoff | 10 | Minimum player count required for bomb carrier buffs to be activated. |
 | tank_bomb_capture_rate | 2.9 | Capture rate for robots to capture a control point with the bomb. |
 | tank_bomb_capture_size | -175.0 -175.0 -50.0 175.0 175.0 125.0 | Define the bomb capture area size. First 3 numbers are the x,y,z mins. Last 3 numbers are the x,y,z maxs. Delimited by space. |
 | tank_bomb_distance_warn | 650.0 | Distance the bomb must be from the goal for warnings to sound. |
