@@ -68,7 +68,7 @@
 | tank_classlimit_red_sniper | 2 | Class limit for sniper. Set to -1 for no limit. |
 | tank_classlimit_red_soldier | 2 | Class limit for soldier. Set to -1 for no limit. |
 | tank_classlimit_red_spy | 2 | Class limit for spy. Set to -1 for no limit. |
-| tank_cooldown | 28.0 | Seconds after a tank is killed that another one will spawn on the track. |
+| tank_cooldown | 28.0 | Seconds after the tank is killed that a Giant Robot will spawn into the game. |
 | tank_currency_crit | 5.0 | (Seconds) Crit duration after a RED team member touches a currencypack. |
 | tank_default_giant_scale | 1.75 | The default giant scale that will be used if no scale is specified in the giant's template. |
 | tank_deploy_distance | 400.0 | Trigger the tank deploy sequence when the cart is this close to the end. |
