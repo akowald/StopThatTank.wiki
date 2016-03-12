@@ -76,7 +76,7 @@ To tell the server to use your new map cycle, add the following line to your `tf
 ### Niko's amazing multi-mod server!
 This option is for people that would like to run more than one gamemode on their server. STT is designed to quarantine itself when it is disabled so as to not interfere with any other fancy mods you may be running. Out of the box, STT will try and run on any maps with the `pl_`, `plr_`, or `stt_` prefix.
 
-If you do not want STT to run on a particular map, just set the `tank_enabled` convar to `0`. This convar takes effect on map change. Set `tank_enabled` to `1` to turn STT back on again.
+If you do not want STT to run on a particular map, just set the `tank_enabled` convar to `0`. This convar takes effect on map change. Set `tank_enabled` to `1` to turn STT back on again. Tip: [Ultimate Map Chooser](https://forums.alliedmods.net/showthread.php?t=134190) can be configured to run commands when specific map groups are chosen.
 
 ### sv_pure
 A pure server forces clients to use content that matches the server. The default value of `sv_pure 0` applies the rules in `cfg/pure_server_minimal.txt` only. These rules miss a few MVM particles which players can use to their advantage to block particles from the tank, sentry buster, or bomb explosion. To prevent players from being able to do this, add the following lines to `cfg/pure_server_minimal.txt`:
