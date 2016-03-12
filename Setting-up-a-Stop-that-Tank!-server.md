@@ -20,7 +20,7 @@ Download the latest release of STT [here](https://github.com/akowald/StopThatTan
 At this point, STT should be fully installed. If you switch over to a payload or payload race map, you should see the [tank boss](https://wiki.teamfortress.com/wiki/Tank_Robot). You can type **!stt** in chat to confirm that STT is running.
 
 To get the most out of STT, take some time and go over the many commands and cvars available to you:
-* [List of console commands and variables (cvars)](List-of-commands-and-cvars)
+* [List of console commands and variables (cvars)](https://github.com/akowald/StopThatTank/wiki/List-of-console-commands-and-variables-(cvars))
 
 You can change any of these cvars by placing them in `tf/cfg/server.cfg` which is executed every map change. Tip: The config file `tf/cfg/stt.cfg` will be executed only when STT is enabled.
 
