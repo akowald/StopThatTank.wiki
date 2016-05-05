@@ -14,7 +14,7 @@
 # Console variables (cvars)
 | Name | Default value | Description |
 | :--- | ------------: | :---------- |
-| tank_bomb_buffs_cutoff | 10 | Minimum player count required for bomb carrier buffs to be activated. |
+| tank_bomb_buffs_cutoff | 10 | Minimum player count required bomb carrier buffs to be activated. |
 | tank_bomb_capture_rate | 2.9 | Capture rate for robots to capture a control point with the bomb. |
 | tank_bomb_capture_size | -175.0 -175.0 -50.0 175.0 175.0 125.0 | Define the bomb capture area size. First 3 numbers are the x,y,z mins. Last 3 numbers are the x,y,z maxs. Delimited by space. |
 | tank_bomb_distance_warn | 650.0 | Distance the bomb must be from the goal for warnings to sound. |
@@ -49,7 +49,7 @@
 | tank_checkpoint_distance | 5600 | Track distance for each simulated extra tank. These are used in checkpoint tank health bonus calculation. |
 | tank_checkpoint_health | 0.2 | Tank health percentage earned when a checkpoint is reached. |
 | tank_checkpoint_interval | 0.2 | Seconds that must pass before the tank is healed. |
-| tank_checkpoint_time | 26.0 | Seconds that the tank will incrementally heal tank_checkpoint_health. |
+| tank_checkpoint_time | 20.0 | Seconds that the tank will incrementally heal tank_checkpoint_health. |
 | tank_classlimit_blu_demoman | 2 | Class limit for demoman. Set to -1 for no limit. |
 | tank_classlimit_blu_engineer | 2 | Class limit for engineer. Set to -1 for no limit. |
 | tank_classlimit_blu_heavy | 2 | Class limit for heavy. Set to -1 for no limit. |
@@ -86,6 +86,7 @@
 | tank_giant_deathpit_min_z | 500.0 | Minimum boost scaling in the Z(up) direction. |
 | tank_giant_force | -1 | Index of giant template to pick. (-1 = random) |
 | tank_giant_gibs | 5 | Number of gibs that spawn when a giant is destroyed. Set to 0 to spawn no gibs. |
+| tank_giant_hand_scale | 1.9 | Giant hand scale to use when the special giant tag is set. |
 | tank_giant_health_multiplier | 1.0 | Set a giant max health multiplier that is applied to the total health of the tank. (includes overheal) 2.0 = double giant health. |
 | tank_giant_hhh_cap | 250.0 | Damage cap for the HHH Halloween boss against the giant. |
 | tank_giant_knife_damage | 500 | Increase backstab damage against Giant Robots by given damage. |
@@ -130,20 +131,21 @@
 | tank_rage_low | 20.0 | The rage meter will show when the player's rage meter has this much time (seconds) left. |
 | tank_rage_scale | 25.0 | The maximum time (seconds) that will be added to the rage meter base. This will scale for player count. |
 | tank_reanimator_maxhealth_multiplier | 0.5 | The max health multiplier of the player's max health. |
-| tank_reanimator_revive_multiplier | 10 | The health added for each successful revive of a player. |
+| tank_reanimator_revive_multiplier | 5 | The health added for each successful revive of a player. |
 | tank_respawn_advantage_cap | 3 | Maximum Giant Robot advantage amount that can be factored into respawn time. Set to 0 to disable. |
 | tank_respawn_advantage_mult | 3.0 | Respawn time multiplier per each Giant Robot advantage. |
 | tank_respawn_advantage_runaway | 2 | When the Giant Robot advantage is equal to or greater than this, the opposite team's respawn is reduced. Set to a really high number like 100 to disable. |
 | tank_respawn_base | 0.1 | Respawn time base for both teams. |
 | tank_respawn_bomb | 3.0 | Respawn time for RED during the bomb mission. This will be scaled to playercount: x/24*this = final respawn time. |
 | tank_respawn_cart_behind | 0.25 | A team's tank is considered behind if the difference is greater than this percentage of total track length. Set to over 1.0 to disable. |
-| tank_respawn_giant | 9.0 | Respawn time for BLU when a giant is out. Note: This will be scaled to playercount: x/24*this = final respawn time. |
+| tank_respawn_giant | 9.0 | Respawn time for BLU in pl when a Giant is out. Note: This will be scaled to playercount: x/24*this = final respawn time. |
 | tank_respawn_race | 3.0 | Respawn time for both teams in tank race (plr). Note: This will be scaled to playercount: x/24*this = final respawn time. |
 | tank_respawn_scale_min | 0.5 | Scaled respawn times will be a minimum of this percentage. Set to a high number such as 5.0 to disable. |
+| tank_respawn_tank | 2.0 | Respawn time for BLU in pl when the Tank is out. Note: This will be scaled to playercount: x/24*this = final respawn time. |
 | tank_robot | 1 | 0/1 - Make use of robot player models. |
 | tank_scramble_enabled | 1 | 0/1 - Enable or disable triggering team scrambles. |
 | tank_scramble_giants | 2 | Scramble teams in payload race if one team has this many or more giants alive when the round is over. Set to -1 to disable. |
-| tank_scramble_health | 0.1 | Trigger a team scramble if the tank's health is greater than this percentage of max health when the round is won. (RED is getting rolled) |
+| tank_scramble_health | 0.03 | Trigger a team scramble if the tank's health is greater than this percentage of max health when the round is won. (RED is getting rolled) |
 | tank_scramble_progress | 0.25 | Scramble teams if the difference between the two team's tanks is more than this percentage. Set to over 1.0 to disable. |
 | tank_sirnukes_cap | 500 | Cap for sir nukesalot's deflected projectiles self damage. |
 | tank_speed | 45.0 | The maximum speed (units / second) that the tank can move. |
@@ -155,6 +157,7 @@
 | tank_team_blue_plr | BLU-BOTS | Team name of the BLUE team in plr. |
 | tank_team_red | HUMANS | Team name of the RED team. |
 | tank_team_red_plr | RED-BOTS | Team name of the RED team in plr. |
+| tank_teleporter_build_mult | 2.2 | Increased teleporter build multiplier for the BLU team in pl and ALL teams in plr. (Set to a negative number to disable.) |
 | tank_teleport_goal |  | The targetname of the path_track to teleport the cart to when the bomb is deployed. The cart will start moving forward from this position and trigger a win. |
 | tank_teleport_start_blue |  | The targetname of the path_track to teleport the cart to when the round begins. Leaving this blank will use start_node from the team_train_watcher. Set this to "disabled" to disable teleporting. |
 | tank_teleport_start_red |  | The targetname of the path_track to teleport the cart to when the round begins. Leaving this blank will use start_node from the team_train_watcher. Set this to "disabled" to disable teleporting. |
