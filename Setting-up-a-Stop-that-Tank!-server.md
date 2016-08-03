@@ -58,6 +58,7 @@ This option means that you'd like to run STT all the time and only maps that fun
     pl_cactuscanyon
     pl_frontier_final
     pl_goldrush
+    pl_swiftwater_final1
     pl_hoodoo_final
     pl_thundermountain
     pl_upward
