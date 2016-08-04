@@ -2,7 +2,7 @@ This tutorial will guide you step-by-step through the process of setting up a St
 
 ## Step one: Install MetaMod & SourceMod
 * [MetaMod](http://www.metamodsource.net)
-* [SourceMod](http://www.sourcemod.net)
+* [SourceMod](http://www.sourcemod.net) - *version 1.8 or higher required*
 
 ## Step two: Install the Stop that Tank! mod
 
