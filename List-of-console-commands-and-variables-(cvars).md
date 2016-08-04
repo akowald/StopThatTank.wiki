@@ -150,3 +150,4 @@
 | tank_helltower_time_gates_open | 30.0 | Seconds after hell starts that the gates open in hell. This triggers the relay which will then delay an additional 29 seconds. |
 | tank_giant_hhh_cap | 250.0 | Damage cap for the HHH Halloween boss against the giant. |
 | tank_jarate_on_hit_time | 4.0 | Seconds that jarate is applied for the jarate_on_hit giant tag. |
+**Total of 136 cvars!**
