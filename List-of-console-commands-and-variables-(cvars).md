@@ -14,6 +14,9 @@
 # Console variables (cvars)
 | Name | Default value | Description |
 | :--- | ------------: | :---------- |
+| tank_bisonboost_damage | 1.6 | Scale amount for the damage of bison/pomson projectiles when the 'bison_boost' giant tag is set. |
+| tank_bisonboost_scale | 2.0 | Model scale amount of bison/pomson projectiles when the 'bison_boost' giant tag is set. |
+| tank_bisonboost_speed | 1.4286 | Scale amount for the velocity of bison/pomson projectiles when the 'bison_boost' giant tag is set. |
 | tank_bomb_buffs_cutoff | 5 | Minimum player count required for bomb carrier buffs to be activated. |
 | tank_bomb_capture_rate | 2.9 | Capture rate for robots to capture a control point with the bomb. |
 | tank_bomb_capture_size | -175.0 -175.0 -50.0 175.0 175.0 125.0 | Define the bomb capture area size. First 3 numbers are the x,y,z mins. Last 3 numbers are the x,y,z maxs. Delimited by space. |
@@ -31,6 +34,9 @@
 | tank_bomb_time_deploy | 1.9 | Seconds that it takes for a robot to deploy a bomb. |
 | tank_bomb_time_penalty | 8.0 | Time (seconds) after a bomb turns up out of bounds that it is respawned back in the game. |
 | tank_bomb_win_speed | 500.0 | Speed of the payload cart when the robots deploy the bomb, winning the round. |
+| tank_boss_health_hhh | 0.65 | Max health modifier for Horseless Headless Horsemann. |
+| tank_boss_health_merasmus | 0.2 | Max health modifier for Merasmus. |
+| tank_boss_health_mono | 0.4 | Max health modifier for Monoculus. |
 | tank_buster_cap | 1000 | Damage cap against giant robots. |
 | tank_buster_excempt_medic_uber | 0.5 | Uber built to excempt the player from becoming a sentry buster. 0.5 = 50%. |
 | tank_buster_explode_damage | 2500 | Damage dealt inside explosion radius. |
@@ -52,6 +58,24 @@
 | tank_checkpoint_health | 0.15 | Tank health percentage earned when a checkpoint is reached. |
 | tank_checkpoint_interval | 0.1 | Seconds that must pass before the tank is healed. |
 | tank_checkpoint_time | 1.0 | Seconds that the tank will incrementaly heal tank_checkpoint_health. |
+| tank_classlimit_blu_demoman | 2 | Class limit for demoman. Set to -1 for no limit. |
+| tank_classlimit_blu_engineer | 2 | Class limit for engineer. Set to -1 for no limit. |
+| tank_classlimit_blu_heavy | 2 | Class limit for heavy. Set to -1 for no limit. |
+| tank_classlimit_blu_medic | 2 | Class limit for medic. Set to -1 for no limit. |
+| tank_classlimit_blu_pyro | 2 | Class limit for pyro. Set to -1 for no limit. |
+| tank_classlimit_blu_scout | 2 | Class limit for scout. Set to -1 for no limit. |
+| tank_classlimit_blu_sniper | 2 | Class limit for sniper. Set to -1 for no limit. |
+| tank_classlimit_blu_soldier | 2 | Class limit for soldier. Set to -1 for no limit. |
+| tank_classlimit_blu_spy | 2 | Class limit for spy. Set to -1 for no limit. |
+| tank_classlimit_red_demoman | 2 | Class limit for demoman. Set to -1 for no limit. |
+| tank_classlimit_red_engineer | 2 | Class limit for engineer. Set to -1 for no limit. |
+| tank_classlimit_red_heavy | 2 | Class limit for heavy. Set to -1 for no limit. |
+| tank_classlimit_red_medic | 2 | Class limit for medic. Set to -1 for no limit. |
+| tank_classlimit_red_pyro | 2 | Class limit for pyro. Set to -1 for no limit. |
+| tank_classlimit_red_scout | 2 | Class limit for scout. Set to -1 for no limit. |
+| tank_classlimit_red_sniper | 2 | Class limit for sniper. Set to -1 for no limit. |
+| tank_classlimit_red_soldier | 2 | Class limit for soldier. Set to -1 for no limit. |
+| tank_classlimit_red_spy | 2 | Class limit for spy. Set to -1 for no limit. |
 | tank_cooldown | 28.0 | Seconds after the tank is killed that a Giant Robot will spawn into the game. |
 | tank_currency_crit | 5.0 | (Seconds) Crit duration after a RED team member touches a currencypack. |
 | tank_default_giant_scale | 1.75 | The default giant scale that will be used if no scale is specified in the giant's template. |
@@ -73,7 +97,9 @@
 | tank_giant_gibs | 5 | Number of gibs that spawn when a giant is destroyed. Set to 0 to spawn no gibs. |
 | tank_giant_hand_scale | 1.9 | Giant hand scale to use when the special giant tag is set. |
 | tank_giant_health_multiplier | 1.0 | Set a giant max health multiplier that is applied to the total health of the tank. (includes overheal) 2.0 = double giant health. |
-| tank_giant_hhh_cap | 250.0 | Damage cap for the HHH Halloween boss against the giant. |
+| tank_giant_hhh_block_stun | 0 | 0/1 - Enable or disable ghost scare stun on giants. |
+| tank_giant_hhh_cap | 310.0 | Damage cap for the HHH Halloween boss against the giant. |
+| tank_giant_hhh_cooldown | 15.0 | Time after taking damage from the HHH before the giant can be chased again. |
 | tank_giant_knife_damage | 750 | Set backstab damage against Giant Robots by given damage. |
 | tank_giant_scale_healing | 1 | 0/1 - Enable or disable giant healing scaling for low player counts in pl. |
 | tank_giant_time_afk | 7.0 | Seconds after spawning when a giant will be considered AFK. |
@@ -120,7 +146,7 @@
 | tank_reanimator_vac_uber | 0.75 | Percent of max health to instantly heal when the player pops a vaccinator uber while healing a revive marker. |
 | tank_respawn_advantage_cap | 3 | Maximum Giant Robot advantage amount that can be factored into respawn time. Set to 0 to disable. |
 | tank_respawn_advantage_mult | 3.0 | Respawn time multiplier per each Giant Robot advantage. |
-| tank_respawn_advantage_runaway | 2 | When the Giant Robot advantage is equal to or greater than this, the opposite team's respawn is reduced. Set to a really high number like 100 to disable. |
+| tank_respawn_advantage_runaway | 1 | When the Giant Robot advantage is equal to or greater than this, the opposite team's respawn is reduced. Set to a really high number like 100 to disable. |
 | tank_respawn_base | 0.1 | Respawn time base for both teams. No respawn time can be less than this value. |
 | tank_respawn_bomb | 3.0 | Respawn time for RED during the bomb mission. This will be scaled to playercount: et/12*this = final respawn time. |
 | tank_respawn_cart_behind | 0.25 | A team's tank is considered behind if the difference is greater than this percentage of total track length. Set to over 1.0 to disable. |
@@ -128,7 +154,7 @@
 | tank_respawn_giant_tag | 0.1 | Respawn time for BLU in pl when a Giant with the 'dont_change_respawn' tag is out. |
 | tank_respawn_race | 3.0 | Respawn time for both teams in tank race (plr). Note: This will be scaled to playercount: et/12*this = final respawn time. |
 | tank_respawn_scale_min | 0.5 | Scaled respawn times will be a minimum of this percentage. Set to a high number such as 5.0 to disable. |
-| tank_respawn_tank | 2.0 | Respawn time for BLU in pl when the Tank is out. Note: This will be scaled to playercount: et/12*this = final respawn time. |
+| tank_respawn_tank | 3.0 | Respawn time for BLU in pl when the Tank is out. Note: This will be scaled to playercount: et/12*this = final respawn time. |
 | tank_robot | 1 | 0/1 - Make use of robot player models. |
 | tank_scramble_enabled | 1 | 0/1 - Enable or disable triggering team scrambles. |
 | tank_scramble_giants | 2 | Scramble teams in payload race if one team has this many or more giants alive when the round is over. Set to -1 to disable. |
@@ -138,7 +164,7 @@
 | tank_speed | 45.0 | The maximum speed (units / second) that the tank can move. |
 | tank_stuck_time | 2.0 | Seconds a player must be stuck in a tank to be teleported back out. |
 | tank_superspy_jump_height | 2.0 | Super spy jump height percentage while cloaked. |
-| tank_superspy_move_speed | 1.5 | Super spy move speed percentage while cloaked. |
+| tank_superspy_move_speed | 1.4 | Super spy move speed percentage while cloaked. |
 | tank_sv_tags | 1 | 0/1 - Whether or not to attempt to set an 'stt' tag inside of sv_tags. |
 | tank_team_blue | ROBOTS | Team name of the BLUE team. |
 | tank_team_blue_plr | BLU-BOTS | Team name of the BLUE team in plr. |
@@ -150,4 +176,4 @@
 | tank_updates_panel | 1 | 0 - never show updates panel \| 1 - only show when requested by !stt in chat \| 2 - show when the player first spawns |
 | tank_weapon_inspect | 2 | 0 - no changes to the game \| 1 - only the giant's weapons can be inspected \| 2 - every weapon can be inspected. |
 | tank_zap_penalty | 200 | Metal penalty for zapping Sir Nukesalot's projectile with the short circuit. |
-**Total of 136 cvars!**
+**Total of 162 cvars!**
