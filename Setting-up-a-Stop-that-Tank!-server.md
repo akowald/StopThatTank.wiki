@@ -9,7 +9,7 @@ This tutorial will guide you step-by-step through the process of setting up a St
 ### Extensions
 STT requires a few extensions not included with SourceMod. Here's a handy list of them:
 * [TF2Items](https://builds.limetech.org/?p=tf2items)
-* [DHooks](https://forums.alliedmods.net/showthread.php?t=180114)
+* [DHooks](https://forums.alliedmods.net/showpost.php?p=2588686&postcount=589)
 * (optional) [SteamTools](https://builds.limetech.org/?p=steamtools) - Overrides the game from 'Team Fortress' to 'Stop that Tank!' in the server browser.
 * (optional) [SendProxy](https://github.com/akowald/sendproxy/releases) - Allows the Giant Engineer to destroy sapped buildings. Removes the miniboss health meter from the Super Spy when he is disguised.
 
